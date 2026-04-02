@@ -1,13 +1,14 @@
 import './App.css'
+import StartPage from './Components/StartPage'
 
 function App() {
 
 
   return (
-    <>
-      <h1>Hello, LaunchCode</h1>
-    </>
+    <div>
+      <StartPage/>
+    </div>
   )
 }
 
-export default App
+export default App;
